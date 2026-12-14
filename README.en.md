@@ -2,13 +2,14 @@
 
 # XBOX OG NINJA×DOA PC Launcher
 
-An unofficial native Windows port of six original-Xbox games of two series, Ninja Gaiden and Dead or Alive: one
-launcher, one package, installing from your own game images.
+An unofficial native Windows port of seven original-Xbox games of three series, Ninja Gaiden, Dead or Alive and Tenchu:
+one launcher, one package, installing from your own game images.
 
 | Series | Games |
 |---|---|
 | Ninja Gaiden | Ninja Gaiden Black (US, Japan / Korea and European retail, basic va-zh-x2, Hurricane vb-zh-x2.1 / vb-jp-x2.1); Ninja Gaiden (2004) (US and European discs with their online updates, the Japanese shop demo, the Hurricane Packs) |
 | Dead or Alive | Dead or Alive 1 Ultimate, Dead or Alive 2 Ultimate, Dead or Alive 3 (US, European, Japanese, Asian), Dead or Alive Xtreme Beach Volleyball |
+| Tenchu | Tenchu: Return from Darkness (Japanese, US, European English / French; from 1.1.0) |
 
 **Download**: [latest release](https://github.com/akirahayabusa/xbox-og-ninja-x-doa-pc-launcher-release/releases/latest).
 This repository only holds the releases; the source (GPL-2.0) is in
@@ -27,7 +28,7 @@ Version numbers start again at 1.0.0.
    settings, saves, backups and online console move in, the games installed there are used where they are, and the old
    folder is not changed.
 
-No game data is included. The full guides are `README.md`, `README-Ninja-Gaiden.md` and `README-DOA.md` in the package
+No game data is included. The full guides are `README.md` (with a Tenchu section), `README-Ninja-Gaiden.md` and `README-DOA.md` in the package
 (each with an English version).
 
 ## Screenshots
@@ -46,8 +47,9 @@ No game data is included. The full guides are `README.md`, `README-Ninja-Gaiden.
 
 ## Legal
 
-This project is not affiliated with or endorsed by Koei Tecmo, Team NINJA or Microsoft. Ninja Gaiden and Dead or Alive
-are trademarks of Koei Tecmo; Xbox is a trademark of Microsoft. The package contains no game code or data; please use
+This project is not affiliated with or endorsed by Koei Tecmo, Team NINJA, FromSoftware, Activision or Microsoft. Ninja
+Gaiden and Dead or Alive are trademarks of Koei Tecmo; Tenchu is a trademark of FromSoftware; Xbox is a trademark of
+Microsoft. The package contains no game code or data; please use
 your own legally obtained copies of the games.
 
 The program is licensed under the GNU General Public License, version 2 or (at your option) any later version; see `LICENSE`.
